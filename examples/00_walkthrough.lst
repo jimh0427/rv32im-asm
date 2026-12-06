@@ -1,0 +1,25 @@
+; 00_walkthrough.s   text=20  data=4  bss=0  file=36 bytes
+
+                  .equ LEDR, 0xFF200000
+                  .text
+00010000 FF2002B7 _start: li t0, LEDR
+00010004 00028293
+00010008 00500313 li t1, 5
+0001000C 0062A023 loop:   sw t1, 0(t0)
+00010010 FFDFF06F j loop
+00010014 00000000 (패딩)
+00010018 00000000 (패딩)
+0001001C 00000000 (패딩)
+                  .data
+00010020 07000000 count:  .word 7
+
+SYMBOLS
+_start                   00010000 T
+loop                     0001000C T
+count                    00010020 D
+LEDR                     FF200000 =
+TEXT_START               00010000 =
+_bss_end                 00010030 =
+_bss_start               00010030 =
+_data_start              00010020 =
+_stack_top               00040000 =

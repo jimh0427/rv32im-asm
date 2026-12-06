@@ -1,0 +1,188 @@
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7qc9nx1f/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpqajettwn/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpfaiju7t1/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpy7102rqs/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpqxm1g6am/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpvzfca60c/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpca3alyur/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5qj_b_8r/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpol31pif1/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpld0_nls2/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpc3jp3ww3/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpnhdc46ng/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpylc6l2u2/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpo60stn1m/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmprzpbz6vy/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpf1m1d2ch/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpp1ix6txc/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpe4eg7boq/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpsfghzk1z/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp0kj3_zj5/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpmj3jn0m1/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7se1u097/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpq57kgm3w/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpu0gscta5/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp1fn3gvw9/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpgvu9cyck/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpi61q0al_/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpv5vevb5w/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpa3d8wf86/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp_rl2x7hu/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpa1kgur4r/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp2g2u8n5r/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpj742y4i0/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpfq8aut3x/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5zt6om46/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp4qb9xr2i/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp0bi3yipe/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpi934qr_d/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpojlmof55/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpq1l6fy96/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpf8c13sfl/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp1hqn43o4/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpz2dllhr8/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp20hwrb2j/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpker0rj5s/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp4ebd3aqp/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpdam44g5q/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpqtxdetci/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp9pebfszr/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp6aa1afnb/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpphfrdr3u/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5pgwhocw/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpx5pm1e45/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmptfajlgrz/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp1tej3y_o/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpjx1__iu8/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpcw3c3y9z/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp25mhoyfh/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp66ffvw8y/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmplui5cpj1/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpmjcpq5m0/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......
+----------------------------------------------------------------------
+Ran 7 tests in 1.109s
+
+OK

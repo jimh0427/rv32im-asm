@@ -1,0 +1,83 @@
+test_frames (tests.test_examples.Ball.test_frames) ... FAIL
+test_measure (tests.test_examples.Reaction.test_measure) ... ok
+test_too_early_fails (tests.test_examples.Reaction.test_too_early_fails) ... ok
+test_commands (tests.test_examples.Shell.test_commands) ... FAIL
+test_helpers (tests.test_examples.Shell.test_helpers) ... ok
+test_timer_trap_toggles_led9 (tests.test_examples.Shell.test_timer_trap_toggles_led9) ... ERROR
+test_init (tests.test_examples.Stopwatch.test_init) ... FAIL
+test_key_trap (tests.test_examples.Stopwatch.test_key_trap) ... ERROR
+test_timer_trap_counts (tests.test_examples.Stopwatch.test_timer_trap_counts) ... ERROR
+
+======================================================================
+ERROR: test_timer_trap_toggles_led9 (tests.test_examples.Shell.test_timer_trap_toggles_led9)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_examples.py", line 296, in test_timer_trap_toggles_led9
+    b.trap("HANDLER", 0x80000010)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/rv32im-asm/tests/test_examples.py", line 91, in trap
+    self.uc.emu_start(self.sym[label], SENT, count=count)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/unicorn/unicorn_py3/unicorn.py", line 766, in emu_start
+    raise UcError(status)
+unicorn.unicorn_py3.unicorn.UcError: Unhandled CPU exception (UC_ERR_EXCEPTION)
+
+======================================================================
+ERROR: test_key_trap (tests.test_examples.Stopwatch.test_key_trap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_examples.py", line 146, in test_key_trap
+    b.trap("HANDLER", 0x80000012)                 # KEY0: 정지
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/rv32im-asm/tests/test_examples.py", line 91, in trap
+    self.uc.emu_start(self.sym[label], SENT, count=count)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/unicorn/unicorn_py3/unicorn.py", line 766, in emu_start
+    raise UcError(status)
+unicorn.unicorn_py3.unicorn.UcError: Unhandled CPU exception (UC_ERR_EXCEPTION)
+
+======================================================================
+ERROR: test_timer_trap_counts (tests.test_examples.Stopwatch.test_timer_trap_counts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_examples.py", line 126, in test_timer_trap_counts
+    b.trap("HANDLER", 0x80000010)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/rv32im-asm/tests/test_examples.py", line 91, in trap
+    self.uc.emu_start(self.sym[label], SENT, count=count)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/unicorn/unicorn_py3/unicorn.py", line 766, in emu_start
+    raise UcError(status)
+unicorn.unicorn_py3.unicorn.UcError: Unhandled CPU exception (UC_ERR_EXCEPTION)
+
+======================================================================
+FAIL: test_frames (tests.test_examples.Ball.test_frames)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_examples.py", line 240, in test_frames
+    self.assertGreater(bounces, 0)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: 0 not greater than 0
+
+======================================================================
+FAIL: test_commands (tests.test_examples.Shell.test_commands)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_examples.py", line 281, in test_commands
+    self.assertEqual(out.count("> "), 12)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 15 != 12
+
+======================================================================
+FAIL: test_init (tests.test_examples.Stopwatch.test_init)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_examples.py", line 109, in test_init
+    self.assertEqual(b.uc.reg_read(rc.UC_RISCV_REG_MIE), (1 << 16) | (1 << 18))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 327680
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.804s
+
+FAILED (failures=3, errors=3)

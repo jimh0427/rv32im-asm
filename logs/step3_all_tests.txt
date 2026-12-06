@@ -1,0 +1,57 @@
+test_bss_not_in_file (test_assembler.DataLayout.test_bss_not_in_file) ... ok
+test_char_and_string_escapes (test_assembler.DataLayout.test_char_and_string_escapes) ... ok
+test_default_section_is_text (test_assembler.DataLayout.test_default_section_is_text) ... ok
+test_forward_equ_and_expressions (test_assembler.DataLayout.test_forward_equ_and_expressions) ... ok
+test_local_labels_and_hi_lo (test_assembler.DataLayout.test_local_labels_and_hi_lo) ... ok
+test_pdf_page16 (test_assembler.DataLayout.test_pdf_page16) ... ok
+test_text_resumes (test_assembler.DataLayout.test_text_resumes) ... ok
+test_bad_label_name (test_assembler.Errors.test_bad_label_name) ... ok
+test_bad_reg_and_count (test_assembler.Errors.test_bad_reg_and_count) ... ok
+test_branch_range (test_assembler.Errors.test_branch_range) ... ok
+test_bss_value (test_assembler.Errors.test_bss_value) ... ok
+test_byte_range (test_assembler.Errors.test_byte_range) ... ok
+test_cli_no_bin_on_error (test_assembler.Errors.test_cli_no_bin_on_error) ... /tmp/tmpqpe8ral0/bad.s:1: error: 미정의 라벨/심볼: 'nowhere'
+    | j nowhere
+오류 1개: .bin 을 만들지 않음
+ok
+test_duplicate_label (test_assembler.Errors.test_duplicate_label) ... ok
+test_equ_redefine (test_assembler.Errors.test_equ_redefine) ... ok
+test_imm_range (test_assembler.Errors.test_imm_range) ... ok
+test_line_numbers (test_assembler.Errors.test_line_numbers) ... ok
+test_misaligned_insn (test_assembler.Errors.test_misaligned_insn) ... ok
+test_undefined_label (test_assembler.Errors.test_undefined_label) ... ok
+test_unknown (test_assembler.Errors.test_unknown) ... ok
+test_la_is_always_8_bytes (test_assembler.LiLa.test_la_is_always_8_bytes) ... ok
+test_li_rules (test_assembler.LiLa.test_li_rules) ... ok
+test_layout (test_assembler.PdfListing.test_layout) ... ok
+test_machine_words (test_assembler.PdfListing.test_machine_words) ... ok
+test_bytes (test_assembler.WalkthroughByHand.test_bytes) ... ok
+test_branch_directions_and_slt (test_crosscheck.Execute.test_branch_directions_and_slt) ... ok
+test_call_ret_stack (test_crosscheck.Execute.test_call_ret_stack) ... ok
+test_li_values (test_crosscheck.Execute.test_li_values) ... ok
+test_load_store_widths (test_crosscheck.Execute.test_load_store_widths) ... ok
+test_loop_sum_and_data (test_crosscheck.Execute.test_loop_sum_and_data) ... ok
+test_m_extension (test_crosscheck.Execute.test_m_extension) ... ok
+test_data_bytes (test_crosscheck.LlvmCross.test_data_bytes) ... ok
+test_text_bytes (test_crosscheck.LlvmCross.test_text_bytes) ... ok
+test_all_r_type (test_encoders.AgainstLlvm.test_all_r_type) ... ok
+test_addi_nop (test_encoders.PdfAnswers.test_addi_nop) ... ok
+test_beq_plus_8 (test_encoders.PdfAnswers.test_beq_plus_8) ... ok
+test_j_minus_16 (test_encoders.PdfAnswers.test_j_minus_16) ... ok
+test_lui_ledr (test_encoders.PdfAnswers.test_lui_ledr) ... ok
+test_sw_t0_8_sp (test_encoders.PdfAnswers.test_sw_t0_8_sp) ... ok
+test_bad_register (test_encoders.Ranges.test_bad_register) ... ok
+test_branch_far (test_encoders.Ranges.test_branch_far) ... ok
+test_branch_odd (test_encoders.Ranges.test_branch_odd) ... ok
+test_branches (test_step2.AgainstLlvm.test_branches) ... ok
+test_simple_instructions (test_step2.AgainstLlvm.test_simple_instructions) ... ok
+test_bad_register (test_step2.Errors.test_bad_register) ... ok
+test_branch_range_and_odd (test_step2.Errors.test_branch_range_and_odd) ... ok
+test_imm_out_of_range (test_step2.Errors.test_imm_out_of_range) ... ok
+test_operand_count (test_step2.Errors.test_operand_count) ... ok
+test_unknown (test_step2.Errors.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 1.275s
+
+OK

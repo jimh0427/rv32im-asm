@@ -1,0 +1,248 @@
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpsexu70je/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp2defvm4n/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp3ed06axr/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp9wq7ey_i/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpb71i5jms/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp4qna11b9/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp1qhhtkqq/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpep_gnr43/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7deze_zn/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp6uvltxdt/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpxl91wdif/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpy56j5hxm/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp6w74k79n/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp41cscawr/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpnot5cr8x/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpbk74u_vb/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp8v1e5vd8/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpqtw_sluf/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp4hlvkpzm/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpefks5trk/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp0nunxodk/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpwvk_kreg/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmphwslx6i3/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpdsinv9sc/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpjc265ym5/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpxd9k4fnw/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpf4ew0vdh/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpyhwlkxol/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpl85dup0c/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp6jk7p6h6/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmplgjmm3t6/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5levhnak/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpecsrwlzk/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpif89a6r5/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7c543xav/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp8xg4kz8y/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpixbk5kp2/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmprllh2_77/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpcwomvtkl/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmplnpt344b/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpfm2klz6e/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpy5787qy1/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp4fi6al_r/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp3eucyc6n/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpaasr7h00/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7zu3h9_k/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp36uup_kg/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:113: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpnkkqz9vs/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/test_step2.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpyggj2ctd/a.bin'>
+  data = open(b, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......
+======================================================================
+ERROR: test_branches (tests.test_step2.AgainstLlvm.test_branches) [beq 2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 102, in test_branches
+    raw = llvm_bytes_branch_back(src)
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 110, in llvm_bytes_branch_back
+    subprocess.run(["llvm-mc", "-triple=riscv32", "-filetype=obj", "-o", o],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   input=src, text=True, check=True, capture_output=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['llvm-mc', '-triple=riscv32', '-filetype=obj', '-o', '/tmp/tmpnml1gu05/a.o']' returned non-zero exit status 1.
+
+======================================================================
+ERROR: test_branches (tests.test_step2.AgainstLlvm.test_branches) [bne 2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 102, in test_branches
+    raw = llvm_bytes_branch_back(src)
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 110, in llvm_bytes_branch_back
+    subprocess.run(["llvm-mc", "-triple=riscv32", "-filetype=obj", "-o", o],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   input=src, text=True, check=True, capture_output=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['llvm-mc', '-triple=riscv32', '-filetype=obj', '-o', '/tmp/tmpfkwrc0z8/a.o']' returned non-zero exit status 1.
+
+======================================================================
+ERROR: test_branches (tests.test_step2.AgainstLlvm.test_branches) [blt 2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 102, in test_branches
+    raw = llvm_bytes_branch_back(src)
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 110, in llvm_bytes_branch_back
+    subprocess.run(["llvm-mc", "-triple=riscv32", "-filetype=obj", "-o", o],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   input=src, text=True, check=True, capture_output=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['llvm-mc', '-triple=riscv32', '-filetype=obj', '-o', '/tmp/tmp_elunnv9/a.o']' returned non-zero exit status 1.
+
+======================================================================
+ERROR: test_branches (tests.test_step2.AgainstLlvm.test_branches) [bge 2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 102, in test_branches
+    raw = llvm_bytes_branch_back(src)
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 110, in llvm_bytes_branch_back
+    subprocess.run(["llvm-mc", "-triple=riscv32", "-filetype=obj", "-o", o],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   input=src, text=True, check=True, capture_output=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['llvm-mc', '-triple=riscv32', '-filetype=obj', '-o', '/tmp/tmpb7i_b7j6/a.o']' returned non-zero exit status 1.
+
+======================================================================
+ERROR: test_branches (tests.test_step2.AgainstLlvm.test_branches) [bltu 2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 102, in test_branches
+    raw = llvm_bytes_branch_back(src)
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 110, in llvm_bytes_branch_back
+    subprocess.run(["llvm-mc", "-triple=riscv32", "-filetype=obj", "-o", o],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   input=src, text=True, check=True, capture_output=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['llvm-mc', '-triple=riscv32', '-filetype=obj', '-o', '/tmp/tmpqb4eynv0/a.o']' returned non-zero exit status 1.
+
+======================================================================
+ERROR: test_branches (tests.test_step2.AgainstLlvm.test_branches) [bgeu 2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 102, in test_branches
+    raw = llvm_bytes_branch_back(src)
+  File "/home/claude/rv32im-asm/tests/test_step2.py", line 110, in llvm_bytes_branch_back
+    subprocess.run(["llvm-mc", "-triple=riscv32", "-filetype=obj", "-o", o],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   input=src, text=True, check=True, capture_output=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['llvm-mc', '-triple=riscv32', '-filetype=obj', '-o', '/tmp/tmp3dhsu4q7/a.o']' returned non-zero exit status 1.
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.018s
+
+FAILED (errors=6)

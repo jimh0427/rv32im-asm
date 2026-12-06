@@ -1,0 +1,14 @@
+F........
+======================================================================
+FAIL: test_counts (tests.test_coverage.Counts.test_counts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_coverage.py", line 103, in test_counts
+    self.assertEqual(len(names), 20)                           # PDF 4쪽: 가상 명령 20개
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: 21 != 20
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.528s
+
+FAILED (failures=1)

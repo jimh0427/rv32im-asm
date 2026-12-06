@@ -1,0 +1,16 @@
+인코딩 52224개를 훑음: llvm 디코더가 인식한 명령 61개 (RV32IM + Zicsr + 특권 기본)
+
+[A] 디코더는 아는데 이 어셈블러가 모르는 명령: 5개
+    dret         -> 제외 대상: 디버그 모드 명령 (PDF 목록에 없음)
+    fence.i      -> 제외 대상: PDF 18쪽: fence.i 제외 (Zifencei 확장)
+    fence.tso    -> 제외 대상: PDF 9쪽: 인자 없는 fence 만 지원, 그 변형은 목록에 없음
+    sfence.vma   -> 제외 대상: 가상 메모리 (PDF 18쪽: fence.i, sfence.vma 제외)
+    sret         -> 제외 대상: S 모드 명령 (PDF 18쪽: sret, S-모드 CSR 제외)
+
+[B] 이 어셈블러만 아는 (디코더가 인식 못 한) 이름: 0개 []
+
+[C] 확장(zifencei/zihintpause/zicbo*/zicond)을 켜면 더 인식되는 명령: ['cbo.clean', 'cbo.flush', 'cbo.inval', 'cbo.zero', 'czero.eqz', 'czero.nez']
+
+이 어셈블러가 알고 있는 실제 명령: 56개, 가상 명령: 34개
+
+결과: 빠진 명령 없음 (모르는 것은 모두 PDF 제외 대상)

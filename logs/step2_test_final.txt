@@ -1,0 +1,21 @@
+test_all_r_type (test_encoders.AgainstLlvm.test_all_r_type) ... ok
+test_addi_nop (test_encoders.PdfAnswers.test_addi_nop) ... ok
+test_beq_plus_8 (test_encoders.PdfAnswers.test_beq_plus_8) ... ok
+test_j_minus_16 (test_encoders.PdfAnswers.test_j_minus_16) ... ok
+test_lui_ledr (test_encoders.PdfAnswers.test_lui_ledr) ... ok
+test_sw_t0_8_sp (test_encoders.PdfAnswers.test_sw_t0_8_sp) ... ok
+test_bad_register (test_encoders.Ranges.test_bad_register) ... ok
+test_branch_far (test_encoders.Ranges.test_branch_far) ... ok
+test_branch_odd (test_encoders.Ranges.test_branch_odd) ... ok
+test_branches (test_step2.AgainstLlvm.test_branches) ... ok
+test_simple_instructions (test_step2.AgainstLlvm.test_simple_instructions) ... ok
+test_bad_register (test_step2.Errors.test_bad_register) ... ok
+test_branch_range_and_odd (test_step2.Errors.test_branch_range_and_odd) ... ok
+test_imm_out_of_range (test_step2.Errors.test_imm_out_of_range) ... ok
+test_operand_count (test_step2.Errors.test_operand_count) ... ok
+test_unknown (test_step2.Errors.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.207s
+
+OK

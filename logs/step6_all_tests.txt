@@ -1,0 +1,23 @@
+............................/tmp/tmpcemqjw3z/bad.s:1: error: 미정의 라벨/심볼: 'nowhere'
+    | j nowhere
+오류 1개: .bin 을 만들지 않음
+......................................./home/claude/rv32im-asm/tests/../tests/../tests/../tests/../tests/../tests/../tests/test_stale_output.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8dj213lq/a.s' mode='w' encoding='utf-8'>
+  open(s, "w").write("nop\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/../tests/../tests/../tests/../tests/../tests/../tests/test_stale_output.py:35: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8dj213lq/a.s' mode='w' encoding='utf-8'>
+  open(s, "w").write("addi t0, t0, 99999\n")  # 범위 초과
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./home/claude/rv32im-asm/tests/../tests/../tests/../tests/../tests/../tests/../tests/test_stale_output.py:18: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp87bniwqs/prog.s' mode='w' encoding='utf-8'>
+  open(s, "w").write("nop\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/rv32im-asm/tests/../tests/../tests/../tests/../tests/../tests/../tests/test_stale_output.py:21: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp87bniwqs/prog.s' mode='w' encoding='utf-8'>
+  open(s, "w").write("j nowhere\n")           # 정의 안 된 라벨
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./home/claude/rv32im-asm/tests/../tests/../tests/../tests/../tests/../tests/../tests/test_stale_output.py:42: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp19tag88g/p.s' mode='w' encoding='utf-8'>
+  s = os.path.join(d, "p.s"); open(s, "w").write("bogus x\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.
+----------------------------------------------------------------------
+Ran 70 tests in 4.780s
+
+OK

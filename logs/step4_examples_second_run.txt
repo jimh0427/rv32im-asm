@@ -1,0 +1,14 @@
+test_frames (tests.test_examples.Ball.test_frames) ... ok
+test_measure (tests.test_examples.Reaction.test_measure) ... ok
+test_too_early_fails (tests.test_examples.Reaction.test_too_early_fails) ... ok
+test_commands (tests.test_examples.Shell.test_commands) ... ok
+test_helpers (tests.test_examples.Shell.test_helpers) ... ok
+test_timer_trap_toggles_led9 (tests.test_examples.Shell.test_timer_trap_toggles_led9) ... ok
+test_init (tests.test_examples.Stopwatch.test_init) ... ok
+test_key_trap (tests.test_examples.Stopwatch.test_key_trap) ... ok
+test_timer_trap_counts (tests.test_examples.Stopwatch.test_timer_trap_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.550s
+
+OK

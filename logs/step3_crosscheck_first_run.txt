@@ -1,0 +1,158 @@
+.....FFFFFFFFFFFFFFFFF..
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [mulh -7 2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294967295 != 4294967293
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [mulh 7 -2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294967295 != 4294967288
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [mulh -7 -2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 9
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [mulh 2147483648 -1]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 2147483648
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [mulh -123456789 1000]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294967267 != 4294966267
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [mulhsu -7 2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294967295 != 4294967293
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [mulhsu -7 -2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294967289 != 4294967291
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [mulhsu -123456789 1000]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294967267 != 4294966267
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [div -7 2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294967293 != 2147483645
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [div 7 -2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294967293 != 0
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [div -7 -2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3 != 1
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [div 2147483648 -1]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2147483648 != 0
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [div -123456789 1000]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294843840 != 4290548872
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [rem 7 -2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 7
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [rem -7 -2]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294967295 != 4294967291
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [rem 2147483648 -1]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 2147483648
+
+======================================================================
+FAIL: test_m_extension (tests.test_crosscheck.Execute.test_m_extension) [rem -123456789 1000]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/rv32im-asm/tests/test_crosscheck.py", line 261, in test_m_extension
+    self.assertEqual(rv[10], ref(op, a, b))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4294966507 != 4294967211
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.296s
+
+FAILED (failures=17)
